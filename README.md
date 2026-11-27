@@ -22,3 +22,5 @@ Application web front-end développée avec React et Vite pour le projet final d
    `npm run dev`
 5. Pour lancer les tests unitaires :
    `npm test`
+
+   <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/13b13de4-c699-4209-b847-c6c13081927f" />
